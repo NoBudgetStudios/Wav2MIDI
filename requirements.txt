@@ -1,0 +1,5 @@
+# Recommended: Python 3.11 (x64) on Windows
+basic-pitch
+pretty_midi
+numpy
+matplotlib
